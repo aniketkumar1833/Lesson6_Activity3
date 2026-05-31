@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Here's a Drop Down</title>
+</head>
+<body>
+
+    <fieldset>
+        <legend><b>Student Marks Entry</b></legend>
+
+        <form oninput="avg.value=(Number(m1.value)+Number(m2.value)+Number(m3.value))/3">
+
+            <label>Student Name:</label><br>
+            <input type="text" id="name" placeholder="Enter Name">
+            <br><br>
+
+            <label>Subject 1:</label>
+            <select>
+                <option>Mathematics</option>
+                <option>English</option>
+                <option>Science</option>
+            </select>
+            <input type="number" id="m1" placeholder="Marks">
+            <br><br>
+
+            <label>Subject 2:</label>
+            <select>
+                <option>English</option>
+                <option>Mathematics</option>
+                <option>Science</option>
+            </select>
+            <input type="number" id="m2" placeholder="Marks">
+            <br><br>
+
+            <label>Subject 3:</label>
+            <select>
+                <option>Science</option>
+                <option>Mathematics</option>
+                <option>English</option>
+            </select>
+            <input type="number" id="m3" placeholder="Marks">
+            <br><br>
+
+            Average Marks:
+            <output name="avg"></output>
+
+        </form>
+    </fieldset>
+
+</body>
+</html>
